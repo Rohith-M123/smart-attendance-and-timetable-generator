@@ -1,0 +1,7 @@
+{
+  "name": "Smart Attendance Management System",
+  "description": "A comprehensive attendance management system with role-based dashboards, QR code and facial recognition attendance, and AI-powered timetable scheduling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
